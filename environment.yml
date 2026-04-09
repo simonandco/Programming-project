@@ -1,0 +1,14 @@
+name: screen impact on the academic work
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas=2.1.0
+  - numpy=1.25.0
+  - matplotlib=3.7.2
+  - seaborn=0.12.2
+  - statsmodels=0.14.0
+  - jupyter=1.0.0
+  - jupyterlab=4.0.5
+  - pytest=7.4.0

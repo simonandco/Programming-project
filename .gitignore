@@ -1,0 +1,35 @@
+# Données et fichiers lourds
+data/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environnements
+env/
+venv/
+ENV/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
